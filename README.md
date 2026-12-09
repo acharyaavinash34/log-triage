@@ -40,7 +40,7 @@ Reading this like an incident: the export worker is pushing messages to the dead
 
 ## Usage
 
-Requires Python 3.8 or later. No extra packages are needed to run it.
+Requires Python 3.10 or later. No extra packages are needed to run it.
 
 ```bash
 # Summarize a log file
